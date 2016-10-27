@@ -48,5 +48,5 @@ TeeMS-ohjelma
 
 Merkit:
 
-[NtH] = Nice to Have, Ominaisuus joka olisi hyvä olla lopullisessa tuotteessa mutta voidaan jättää pois resurssien vuoksi  
+[NtH] = Nice to Have, Ominaisuus joka olisi hyvä olla lopullisessa tuotteessa mutta voidaan jättää pois resurssien puutteen vuoksi  
 [EoT] = Enough of Time, Ominaisuus joka voidaan lisätä jos aikaa jää runsaasti
